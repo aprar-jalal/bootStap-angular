@@ -1,0 +1,29 @@
+.footer{
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+    background-color: #98989840;
+    gap: 200px;
+    color:rgba(0, 0, 0, 0.67);
+}
+.item{
+    margin-top: 100px;
+    width: 100px;
+    height: 400px;
+}
+
+.item h5{
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 1s ease;
+}
+.item h5:hover{
+    color:black;
+    
+}
+.item p{
+    font-size: 14;
+    font-weight: 300;
+}

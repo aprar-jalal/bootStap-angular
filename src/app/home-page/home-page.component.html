@@ -1,0 +1,81 @@
+<div>
+    
+    <div class="contaner">
+        <div class="card text-bg-dark welcomCard" (click)="changeText()">
+            <img src="assets/image1.jpg" class="card-img" alt="welcom pic">
+            <div class="card-img-overlay">
+                <h2 class="card-text welcom">{{ welcomeMessage }}</h2>
+            </div>
+        </div>
+        <div class="cards " (dblclick)="  dubleClick()">
+            <div class="card mb-3 Contcard card-one">
+                <div class="card-body">
+                    <p class="card-text  ">new course</p>
+                    <h5 class="card-title">laoreet massa a
+                        faucibus</h5>
+                    <span class="card-text">{{cardmassge}}</span>
+                </div>
+            </div>
+            <div class="card mb-3 Contcard card-two">
+                <div class="card-body">
+                    <div class="row">
+                        <p class="card-text"> FEATURED CATECORY</p>
+                        <i class="bi bi-chat-left-dots"></i>
+                        <i class="bi bi-heart heartIcon"></i>
+                    </div>
+                    <h5 class="card-title">sit amet gravida
+                        nibh</h5>
+                    <span class="card-text">View all courses</span>
+                </div>
+            </div>
+            <div class="card mb-3 Contcard card-three">
+                <div class="weather-info">
+                    <h3 class="card-text">9°</h3>
+                    <img src="assets/clouds.png" alt="cloud image">
+                </div>
+                <span>TODAY</span>
+                <p>Feels like rainy in paris</p>
+                <h6>May 2018, 3 Thusday</h6>
+            </div>
+    
+            <div class="card mb-3 Contcard card-four">
+                <img src="assets/image5.jpg" alt="welcom pic">
+                <div class="card-body">
+    
+                    <div class="card-img-overlay">
+                        <h2 class="card-text ">Aenean sit amet
+                            gravida nibh
+                        </h2>
+                        <p> Click watch the video</p>
+                    </div>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+        <div class="dowen-cards">
+            <div class="card mb-3 dowen-card " style="background-color:  #82C9E4; color:white;">
+                <div class="card-body" (click)="onClick()">
+                    <p class="card-text  ">{{newThings}}</p>
+    
+                </div>
+            </div>
+            <div class="card mb-3 dowen-card " style="background-color:  #989898; color:white;">
+                <div class="card-body">
+    
+                    <p class="card-text"> Something cool will be
+                        here soon</p>
+    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="lorem" (click)="changeLorem()">
+        <p>
+            {{ Lorem}}
+        </p>
+    </div>
+    </div>
+    

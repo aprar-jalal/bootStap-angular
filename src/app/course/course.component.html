@@ -1,0 +1,40 @@
+<div class="contaner">
+    <h2>Course Overview (22)</h2>
+    <div class="buttons">
+    <button (click)="ShowHide()"  [ngClass]="{'active-btn': isButtonClicked}">Current Course</button>
+    <button >Completed Course</button>
+    </div>
+    <div class="cards"  *ngIf="ShowImportent">
+        <div class="card">
+            <div class="card text-bg-dark ">
+                <img src="assets/image4.jpg" class="card-img" alt="...">
+                <div class="card-img-overlay-bottom text">
+                    <h2 class="card-text courseOne">Proin sit amet mi tincidunt</h2>
+                    <span class="card-text">Click to view the course</span>
+                </div>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card text-bg-dark ">
+                <img src="assets/image3.jpg" class="card-img" alt="...">
+                <div class="card-img-overlay-bottom text" (click)="ShowAlert()">
+                    <h2 class="card-text courseOne">Pellentesque iaculis
+                        mi eget</h2>
+                    <span class="card-text">Click to view the course</span>
+                </div>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card text-bg-dark ">
+                <img src="assets/image2.jpg" class="card-img" alt="...">
+                <div class="card-img-overlay-bottom text">
+                    <h2 class="card-text courseOne">Class aptent taciti socios
+                        ad litora torquent</h2>
+                    <span class="card-text">Click to view the course</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- [ngClass]="{'active-btn': isCurrent}" (click)="showCurrent()"
+[ngClass]="{'active-btn': isCompleted}" (click)="showCompleted()" -->

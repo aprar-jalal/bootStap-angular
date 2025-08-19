@@ -1,0 +1,233 @@
+
+.contaner {
+    height: 620px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.welcomCard {
+    width: 650px;
+    height: 400px;
+    border: none;
+    margin-left: 68px;
+    margin-top: 9px;
+    background-color: aqua;
+}
+
+.welcomCard .welcom {
+    margin-top: 250px;
+    font-size: 34px;
+    font-weight: 200;
+    width: 300px;
+    margin-left: 20px;
+   
+}
+
+.welcomCard .card-img {
+    border-radius: 0px !important;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.card {
+    border-radius: 0px !important;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    height: 620px;
+    width: 760px;
+    margin-left: 5px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 9px;
+}
+
+.Contcard {
+    width: 370px;
+    height: 295px;
+    margin-right: 10px;
+}
+
+.card-one {
+    background-color: #1e2344;
+    color: white;
+}
+
+.card-one p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.card-one h5 {
+    margin-top: 130px;
+    width: 150px;
+    font-weight: 200;
+    font-size: 20;
+}
+
+.card-one span {
+    font-size: 11px;
+}
+
+.card-two {
+    background-color: #82C9E4;
+    color: white;
+}
+
+.card-two p {
+    font-size: 8;
+    font-weight: 600;
+    margin-top: 10px;
+    width: 220px;
+    margin-right: 60px;
+}
+
+.card-two i {
+    margin: 3px;
+    align-items: center;
+    width: 30px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.card-two .heartIcon {
+    background-color: rgba(255, 255, 255, 0.362);
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-two h5 {
+    margin-top: 110px;
+    width: 150px;
+    font-weight: 200;
+    font-size: 20;
+}
+
+.card-two span {
+    font-size: 13px;
+}
+
+.card-three {
+    background-color: #989898;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    position: relative;
+}
+
+.weather-info {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.weather-info img {
+    width: 35%;
+    height: auto;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.card-three h3 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 80px 0 0 10px;
+}
+
+.card-three span {
+    font-size: 15px;
+    margin-bottom: 12px;
+    margin-left: 10px;
+    background-color: rgba(0, 0, 0, 0.048);
+    width: 100px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.card-three p {
+    margin: 20px 0 0 10px;
+    font-weight: 200;
+}
+
+.card-three h6 {
+    font-size: 14px;
+    margin: 30px 0 0 10px;
+    font-weight: 200;
+    opacity: .8;
+}
+
+.card-four {
+    color: white;
+}
+
+.card-four img {
+    width: 100%;
+    height: 100%;
+}
+
+.card-four h2 {
+    font-size: 24px;
+    font-weight: 300;
+    width: 200px;
+    margin-top: 175px;
+    margin-left: 10px;
+}
+
+.card-four p{
+    font-size: 14;
+    opacity: .7;
+    margin-left: 10px;
+    font-weight: 200;
+}
+
+.dowen-cards{
+  position: absolute;
+  bottom: 0;
+  margin-left: 68px;
+  width:658px;
+  display: flex;
+  top:65.6%;
+  color:white;
+}
+.dowen-card{
+    height: 200px;
+    width:335px;
+    margin: 20px 10px 0 0;
+}
+.dowen-card p {
+    font-size: 15px;
+    width:150px;
+    margin-top: 65px;
+    margin-left:20px ;
+   
+}
+
+.lorem{
+    height:130px;
+    background-color: #5A6B8C ;
+    margin: 0 23px 0 67px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.lorem p {
+    font-size: 20px;
+    width:1000px;
+    color:white;
+}
